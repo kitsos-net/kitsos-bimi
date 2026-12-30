@@ -1,0 +1,7 @@
+/l/*.svg
+  Content-Type: image/svg+xml
+  Cache-Control: public, max-age=86400
+
+/a/*.pem
+  Content-Type: application/x-pem-file
+  Cache-Control: public, max-age=3600
